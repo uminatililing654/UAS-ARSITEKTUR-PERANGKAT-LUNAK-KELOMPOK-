@@ -4,8 +4,6 @@ Rancangan arsitektur sistem perpustakaan digital untuk UAS berbasis proyek **Ars
 
 Dosen pengampu: Abdul Malik, S.Kom., M.Cs.
 
-> **Status:** rancangan konseptual. Belum ada prototipe, kode program, maupun pengukuran. Angka performa dan beban adalah target asumsi.
-
 ## Fitur yang Dirancang
 
 - Login anggota dan petugas
